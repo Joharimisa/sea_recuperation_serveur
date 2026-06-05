@@ -1,0 +1,5 @@
+/home/joharimisa/Documents/SEA/src/cpp/qt_audit/build/CMakeFiles/SEA_AuditDashboard.dir
+/home/joharimisa/Documents/SEA/src/cpp/qt_audit/build/CMakeFiles/edit_cache.dir
+/home/joharimisa/Documents/SEA/src/cpp/qt_audit/build/CMakeFiles/rebuild_cache.dir
+/home/joharimisa/Documents/SEA/src/cpp/qt_audit/build/CMakeFiles/SEA_AuditDashboard_autogen_timestamp_deps.dir
+/home/joharimisa/Documents/SEA/src/cpp/qt_audit/build/CMakeFiles/SEA_AuditDashboard_autogen.dir
